@@ -4,6 +4,8 @@
     <file url="file://$PROJECT_DIR$/cassandra-repository/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/cassandra-template/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/cassandra-template/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mongodb-repository/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mongodb-repository/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/neo4j-api/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/neo4j-repository/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/nosql-datasource/src/main/java" charset="UTF-8" />
